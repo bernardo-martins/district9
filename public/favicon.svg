@@ -1,18 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <g fill="#101114">
-    <path d="M8 4h14v14H8z"/>
-    <path d="M8 22h14v14H8z"/>
-    <path d="M26 22h14v14H26z"/>
-    <path d="M44 22h14v14H44z"/>
-    <path d="M8 40h14v14H8z"/>
-    <path d="M26 40h14v14H26z"/>
-    <path d="M44 40h14v14H44z"/>
+    <path d="M2 2h8v8H2z"/>
+    <path d="M2 12h8v8H2z"/>
+    <path d="M12 12h8v8h-8z"/>
+    <path d="M22 12h8v8h-8z"/>
+    <path d="M2 22h8v8H2z"/>
+    <path d="M12 22h8v8h-8z"/>
+    <path d="M22 22h8v8h-8z"/>
   </g>
-  <g fill="#b56b49">
-    <path d="M44 4h14v14H44z"/>
-    <path d="M49 17h4v7h-4z"/>
-    <path d="M56 25h5v4h-5z"/>
-    <circle cx="61" cy="27" r="3"/>
-    <circle cx="10" cy="59" r="3"/>
-  </g>
+  <path fill="#b56b49" d="M22 2h8v8h-8z"/>
 </svg>
