@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="160" viewBox="0 0 240 53.333" role="img" aria-labelledby="title">
+  <title id="title">District9 logo</title>
+  <g transform="translate(16 12.667)">
+    <g fill="#101114">
+      <path d="M0 0h7.333v7.333H0zM0 10.333h7.333v7.333H0zM10.333 10.333h7.333v7.333h-7.333zM20.667 10.333H28v7.333h-7.333zM0 20.667h7.333V28H0zM10.333 20.667h7.333V28h-7.333zM20.667 20.667H28V28h-7.333z"/>
+    </g>
+    <path fill="#b56b49" d="M20.667 0H28v7.333h-7.333z"/>
+    <path stroke="#aeb0ad" d="M43.5-3v34"/>
+    <text x="59" y="24" fill="#101114" font-family="Georgia, 'Times New Roman', serif" font-size="29" letter-spacing="-1.015">district<tspan fill="#b56b49" font-size="14.5" dx="2" dy="-13.92">9</tspan></text>
+  </g>
+</svg>
