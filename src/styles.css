@@ -307,19 +307,19 @@ footer .brand-logo{transform:scale(.86);transform-origin:left center}
 @media(prefers-reduced-motion:reduce){.language-selector button{transition:none}}
 
 /* Quantitative finance research page */
-.quant-hero{background:var(--paper)}
+.quant-hero{background:var(--paper);padding-block:clamp(32px,5vw,64px) clamp(20px,3vw,36px)}
 .quant-hero h1{max-width:900px;margin:0;font-size:clamp(52px,7vw,88px);line-height:.98;letter-spacing:-.06em;font-weight:500}
 .quant-hero h1 em{color:#b56b49;font-style:normal}
 .quant-lead{max-width:690px;margin:25px 0 28px;color:var(--muted);font-size:16px;line-height:1.75}
-.quant-projects{background:#f7f6f2}
+.quant-projects{background:#f7f6f2;padding-block:clamp(20px,3vw,36px) clamp(40px,5vw,64px)}
 .quant-project-grid{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .quant-project-card{min-width:0;min-height:400px;padding:30px;border:1px solid #dedfdc;border-radius:18px;background:#fff;display:flex;flex-direction:column}
-.quant-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:37px;color:#b56b49}
+.quant-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;color:#b56b49}
 .quant-card-top span{font:11px monospace;color:#868784}
 .quant-project-card>.kicker{margin:0 0 13px;color:#775442;font-size:9px;letter-spacing:.12em}
 .quant-project-card h2{max-width:480px;margin:0 0 15px;font-size:clamp(25px,3vw,34px);line-height:1.13;letter-spacing:-.04em;font-weight:500}
 .quant-project-copy{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
-.quant-project-card ul{list-style:none;margin:auto 0 0;padding:20px 0 0;border-top:1px solid var(--line)}
+.quant-project-card ul{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid var(--line)}
 .quant-project-card li{display:flex;align-items:flex-start;gap:9px;margin:10px 0;color:#55575a;font-size:11px;line-height:1.55}
 .quant-project-card li svg{flex:none;margin-top:1px;color:#b56b49}
 .quant-note{display:flex;align-items:center;justify-content:space-between;gap:40px;background:var(--ink);color:#fff}
@@ -329,7 +329,7 @@ footer .brand-logo{transform:scale(.86);transform-origin:left center}
 .quant-note>div>p:last-child{margin:0;color:#b7b8bb;font-size:13px;line-height:1.7}
 .quant-note .button.quiet{border-color:#4a4b4e;color:#fff;flex:none}
 @media(max-width:900px){.quant-project-grid{grid-template-columns:1fr}.quant-project-card{min-height:340px}.quant-note{align-items:flex-start;flex-direction:column}}
-@media(max-width:600px){.quant-hero h1{font-size:50px}.quant-lead{font-size:14px}.quant-project-card{min-height:0;padding:24px}.quant-card-top{margin-bottom:28px}.quant-project-card ul{margin-top:25px}.quant-note{gap:25px}}
+@media(max-width:600px){.quant-hero h1{font-size:50px}.quant-lead{font-size:14px}.quant-project-card{min-height:0;padding:24px}.quant-card-top{margin-bottom:16px}.quant-note{gap:25px}}
 
 /* Keep the insurance architecture diagram focused on the workflow, not implementation details. */
 .architecture-harness>header span:empty,.architecture-capabilities-cluster>header span:empty,.architecture-results-cluster>header span:empty{display:none}
@@ -344,3 +344,23 @@ footer .brand-logo{transform:scale(.86);transform-origin:left center}
 .education-capabilities .insurance-grid article{min-height:215px}
 .education-page .insurance-approach>p:not(.kicker){max-width:700px}
 @media(max-width:700px){.education-page .insurance-visual{padding:17px}.education-source-note{align-items:flex-start}}
+
+.robotics-demo-grid video, .quant-curve img { display: block; width: 100%; height: auto; }
+.quant-curve { margin: 18px 0; }
+.quant-curve figcaption { margin-top: 12px; font-size: 14px; line-height: 1.55; }
+
+@media (min-width: 1000px) {
+  .broker-capabilities { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.broker-capabilities article:nth-child(1) { --card-tint: #e3edf6; }
+.broker-capabilities article:nth-child(2) { --card-tint: #ffe8da; }
+.broker-capabilities article:nth-child(3) { --card-tint: #e8efda; }
+.broker-capabilities article:nth-child(4) { --card-tint: #f6e9cc; }
+.broker-capabilities article:nth-child(5) { --card-tint: #eee6f6; }
+.broker-capabilities article:nth-child(6) { --card-tint: #dcefeb; }
+@media (hover: hover) {
+  .broker-capabilities article:hover { background-color: var(--card-tint); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .broker-capabilities article { transition: background-color 180ms ease; }
+}
