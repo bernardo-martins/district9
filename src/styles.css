@@ -386,3 +386,9 @@ footer .brand-logo{transform:scale(.86);transform-origin:left center}
   .broker-map-hub { grid-column: 1; grid-row: auto; width: 110px; }
   .broker-map article:nth-of-type(n) { grid-column: 1; }
 }
+
+.blog-page { min-height: 100vh; display: flex; flex-direction: column; }
+.blog-page main { flex: 1; padding-top: clamp(120px, 14vw, 180px); }
+.blog-page h1 { margin: 0; font-size: clamp(44px, 6vw, 72px); font-weight: 500; letter-spacing: -.045em; }
+.blog-page main p { margin: 16px 0 0; color: var(--muted); }
+.blog-page nav [aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }

@@ -5,7 +5,7 @@ const LanguageContext = createContext(null)
 
 const languageCopy = {
   en: {
-    language: 'Language', tagline: "AI for real-world problems", navServices: 'What we do', navSectors: 'Sectors', navAbout: 'About Bernardo', talk: "Book a meeting", openNavigation: 'Open navigation', closeNavigation: 'Close navigation', siteTitle: 'District9 | We put AI to work in your business', siteDescription: "District9 helps teams connect AI to their existing tools, automate repetitive work, and build custom software for real operational needs.",
+    language: 'Language', tagline: "AI for real-world problems", navServices: 'What we do', navSectors: 'Sectors', navAbout: 'About Bernardo', blogTitle: 'Blog', blogEmpty: 'No posts yet.', blogDescription: 'Notes on the projects and research behind District9.', talk: "Book a meeting", openNavigation: 'Open navigation', closeNavigation: 'Close navigation', siteTitle: 'District9 | We put AI to work in your business', siteDescription: "District9 helps teams connect AI to their existing tools, automate repetitive work, and build custom software for real operational needs.",
     heroEyebrow: 'AI & AUTOMATION STUDIO · LISBON + VIENNA', heroTitle: 'We put AI to work', heroEmphasis: 'in your business.', heroLead: 'We help teams connect AI to the tools they already use, simplify everyday tasks, and build tailored software when existing tools are not enough.', heroContact: "Book a meeting", heroServices: 'Explore our services',
     servicesKicker: 'WHAT WE DO', servicesTitle: 'AI. Automation. Solutions.', servicesLead: 'Every project starts with a real need. We listen to your team, find out where we can help, and work out a practical way forward.',
     engagements: [
@@ -49,7 +49,7 @@ const languageCopy = {
     roboticsDiagramTitle: 'An R&D scenario: component sorting', roboticsDiagramLead: 'The simulation illustrates how computer vision could locate a component and guide a robotic arm towards a target tray. This is a research example, not a deployed industrial system.', roboticsDiagramBadge: 'ILLUSTRATIVE R&D EXAMPLE · SIMULATION', roboticsCamera: 'Camera captures a component', roboticsDetect: 'Computer vision locates it', roboticsArm: 'Simulated arm moves the component', roboticsTray: 'Place it in the target tray', roboticsDiagramAria: 'Illustrative R&D component-sorting scenario: a camera captures a component, computer vision locates it, and a simulated arm moves it towards a target tray.',
   },
   de: {
-    language: 'Sprache', tagline: 'KI für Herausforderungen aus der Praxis', navServices: 'Leistungen', navSectors: 'Branchen', navAbout: 'Über Bernardo', talk: "Gespräch vereinbaren", openNavigation: 'Navigation öffnen', closeNavigation: 'Navigation schließen', siteTitle: 'District9 | KI für Ihr Unternehmen', siteDescription: 'District9 integriert KI in bestehende Systeme, vereinfacht wiederkehrende Aufgaben und entwickelt Software für praktische betriebliche Herausforderungen.',
+    language: 'Sprache', tagline: 'KI für Herausforderungen aus der Praxis', navServices: 'Leistungen', navSectors: 'Branchen', navAbout: 'Über Bernardo', blogTitle: 'Blog', blogEmpty: 'Noch keine Beiträge.', blogDescription: 'Einblicke in die Projekte und Forschung von District9.', talk: "Gespräch vereinbaren", openNavigation: 'Navigation öffnen', closeNavigation: 'Navigation schließen', siteTitle: 'District9 | KI für Ihr Unternehmen', siteDescription: 'District9 integriert KI in bestehende Systeme, vereinfacht wiederkehrende Aufgaben und entwickelt Software für praktische betriebliche Herausforderungen.',
     heroEyebrow: 'KI & AUTOMATISIERUNG · LISSABON + WIEN', heroTitle: 'Wir bringen KI', heroEmphasis: 'in Ihr Unternehmen.', heroLead: 'Wir verbinden KI mit den Tools, die Ihr Team bereits nutzt, vereinfachen alltägliche Aufgaben und entwickeln maßgeschneiderte Software, wenn vorhandene Tools nicht ausreichen.', heroContact: "Gespräch vereinbaren", heroServices: 'Unsere Leistungen entdecken',
     servicesKicker: 'WAS WIR TUN', servicesTitle: 'KI. Automatisierung. Lösungen.', servicesLead: 'Jedes Projekt beginnt mit einem konkreten Bedarf. Wir hören Ihrem Team zu, finden heraus, wo wir helfen können, und entwickeln einen praktikablen Weg nach vorn.',
     engagements: [
@@ -93,7 +93,7 @@ const languageCopy = {
     roboticsDiagramTitle: 'F&E-Szenario: Bauteile sortieren', roboticsDiagramLead: 'Die Simulation zeigt, wie Bilderkennung ein Bauteil lokalisieren und einen Roboterarm zum passenden Fach führen könnte. Das ist ein Forschungsbeispiel, kein eingesetztes Industriesystem.', roboticsDiagramBadge: 'ILLUSTRATISCHES F&E-BEISPIEL · SIMULATION', roboticsCamera: 'Kamera erfasst ein Bauteil', roboticsDetect: 'Kamera erkennt das Bauteil', roboticsArm: 'Simulierter Arm bewegt das Bauteil', roboticsTray: 'In die passende Ablage legen', roboticsDiagramAria: 'Illustratives F&E-Szenario zum Sortieren von Bauteilen: Eine Kamera erfasst ein Bauteil, die Bilderkennung lokalisiert es und ein simulierter Arm bewegt es in Richtung einer Ablage.',
   },
   pt: {
-    language: 'Idioma', tagline: 'IA aplicada a desafios do mundo real', navServices: 'O que fazemos', navSectors: 'Setores', navAbout: 'Sobre o Bernardo', talk: "Agendar uma reunião", openNavigation: 'Abrir navegação', closeNavigation: 'Fechar navegação', siteTitle: 'District9 | IA ao serviço do seu negócio', siteDescription: 'A District9 integra IA nos sistemas existentes, simplifica tarefas repetitivas e desenvolve software para responder a desafios concretos do dia a dia.',
+    language: 'Idioma', tagline: 'IA aplicada a desafios do mundo real', navServices: 'O que fazemos', navSectors: 'Setores', navAbout: 'Sobre o Bernardo', blogTitle: 'Blog', blogEmpty: 'Ainda não há artigos.', blogDescription: 'Notas sobre os projetos e a investigação da District9.', talk: "Agendar uma reunião", openNavigation: 'Abrir navegação', closeNavigation: 'Fechar navegação', siteTitle: 'District9 | IA ao serviço do seu negócio', siteDescription: 'A District9 integra IA nos sistemas existentes, simplifica tarefas repetitivas e desenvolve software para responder a desafios concretos do dia a dia.',
     heroEyebrow: 'ESTÚDIO DE IA E AUTOMAÇÃO · LISBOA + VIENA', heroTitle: 'Colocamos a IA', heroEmphasis: 'ao serviço do seu negócio.', heroLead: 'Ligamos a inteligência artificial às ferramentas da sua equipa, simplificamos tarefas do dia a dia e criamos soluções à medida quando as ferramentas existentes não são suficientes.', heroContact: "Agendar uma reunião", heroServices: 'Conheça os nossos serviços',
     servicesKicker: 'O QUE FAZEMOS', servicesTitle: 'IA. Automação. Soluções.', servicesLead: 'Cada projeto começa com uma necessidade real. Ouvimos a sua equipa, identificamos onde podemos ajudar e definimos um caminho prático.',
     engagements: [
@@ -191,7 +191,7 @@ const sectorIcons = [CircleDollarSign, BookOpen, Bot, BarChart3]
 
 function Brand() {
   const copy = useLanguageCopy()
-  return <a className="brand brand-logo" href="#top" aria-label={copy.brandAria}><span className="logo-grid" aria-hidden="true">{Array.from({ length: 9 }, (_, index) => <i key={index} />)}</span><span className="logo-divider" /><span className="logo-word">district<sup>9</sup></span></a>
+  return <a className="brand brand-logo" href={`${import.meta.env.BASE_URL}#top`} aria-label={copy.brandAria}><span className="logo-grid" aria-hidden="true">{Array.from({ length: 9 }, (_, index) => <i key={index} />)}</span><span className="logo-divider" /><span className="logo-word">district<sup>9</sup></span></a>
 }
 
 const clusterConfig = {
@@ -382,10 +382,10 @@ function ParticleCluster() {
   return <div className="particle-cluster"><canvas ref={canvasRef} role="img" aria-label={copy.particleAlt} /><p><span /> {copy.particleHint}</p></div>
 }
 
-function Header() {
+function Header({ onBlog = false }) {
   const copy = useLanguageCopy()
   const [open, setOpen] = useState(false)
-  return <header className="site-header"><Brand /><span className="brand-position">{copy.tagline}</span><nav className={open ? 'open' : ''} onClick={() => setOpen(false)}><a href="#services">{copy.navServices}</a><a href="#sectors">{copy.navSectors}</a><a href="#about">{copy.navAbout}</a></nav><a className="nav-cta" href="#book-meeting">{copy.talk}</a><LanguageSelector /><button className="menu" onClick={() => setOpen(!open)} aria-label={open ? copy.closeNavigation : copy.openNavigation}>{open ? <X /> : <Menu />}</button></header>
+  return <header className="site-header"><Brand /><span className="brand-position">{copy.tagline}</span><nav className={open ? 'open' : ''} onClick={() => setOpen(false)}><a href={`${import.meta.env.BASE_URL}#services`}>{copy.navServices}</a><a href={`${import.meta.env.BASE_URL}#sectors`}>{copy.navSectors}</a><a href={`${import.meta.env.BASE_URL}#about`}>{copy.navAbout}</a><a href={`${import.meta.env.BASE_URL}blog`} aria-current={onBlog ? 'page' : undefined}>{copy.blogTitle}</a></nav><a className="nav-cta" href={`${import.meta.env.BASE_URL}#book-meeting`}>{copy.talk}</a><LanguageSelector /><button className="menu" onClick={() => setOpen(!open)} aria-label={open ? copy.closeNavigation : copy.openNavigation}>{open ? <X /> : <Menu />}</button></header>
 }
 
 function Hero() {
@@ -657,6 +657,18 @@ function QuantProject() {
   </div>
 }
 
+function Blog() {
+  const copy = useLanguageCopy()
+  return <div className="blog-page">
+    <Header onBlog />
+    <main className="section-pad">
+      <h1>{copy.blogTitle}</h1>
+      <p>{copy.blogEmpty}</p>
+    </main>
+    <Footer />
+  </div>
+}
+
 function Contact() {
   const copy = useLanguageCopy()
   const { language } = useContext(LanguageContext)
@@ -678,22 +690,23 @@ export default function App(){
     try { const stored = localStorage.getItem('district9-language'); return stored in languageCopy ? stored : 'en' } catch { return 'en' }
   })
   const copy = languageCopy[language]
+  const path = window.location.pathname.replace(/\/$/, '')
+  const isBlog = path.endsWith('/blog')
   useEffect(() => {
     document.documentElement.lang = language
     const isInsurance = window.location.pathname.replace(/\/$/, '').endsWith('/insurance')
     const isRobotics = window.location.pathname.replace(/\/$/, '').endsWith('/robotics')
     const isEducation = window.location.pathname.replace(/\/$/, '').endsWith('/education')
     if (!isInsurance && !isRobotics && !isEducation) {
-      document.title = copy.siteTitle
+      document.title = isBlog ? `${copy.blogTitle} | District9` : copy.siteTitle
       const description = document.querySelector('meta[name="description"]')
       const ogTitle = document.querySelector('meta[property="og:title"]')
       const ogDescription = document.querySelector('meta[property="og:description"]')
-      if (description) description.content = copy.siteDescription
-      if (ogTitle) ogTitle.content = copy.siteTitle
-      if (ogDescription) ogDescription.content = copy.siteDescription
+      if (description) description.content = isBlog ? copy.blogDescription : copy.siteDescription
+      if (ogTitle) ogTitle.content = document.title
+      if (ogDescription) ogDescription.content = isBlog ? copy.blogDescription : copy.siteDescription
     }
     try { localStorage.setItem('district9-language', language) } catch { /* Storage can be unavailable in private browsing. */ }
-  }, [language, copy])
-  const path = window.location.pathname.replace(/\/$/, '')
-  return <LanguageContext.Provider value={{ language, setLanguage, copy }}>{path.endsWith('/insurance') ? <InsuranceProject /> : path.endsWith('/robotics') ? <RoboticsProject /> : path.endsWith('/education') ? <EducationProject /> : path.endsWith('/quant') ? <QuantProject /> : <><Header/><main><Hero/><Services/><Sectors/><About/><Contact/></main><Footer/></>}</LanguageContext.Provider>
+  }, [language, copy, isBlog])
+  return <LanguageContext.Provider value={{ language, setLanguage, copy }}>{path.endsWith('/insurance') ? <InsuranceProject /> : path.endsWith('/robotics') ? <RoboticsProject /> : path.endsWith('/education') ? <EducationProject /> : path.endsWith('/quant') ? <QuantProject /> : isBlog ? <Blog /> : <><Header/><main><Hero/><Services/><Sectors/><About/><Contact/></main><Footer/></>}</LanguageContext.Provider>
 }
